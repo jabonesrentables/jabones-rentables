@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+:root {
+  /* Superficies */
+  --color-cream: #fffdf9;
+  --color-white: #ffffff;
+
+  /* Lavanda — color primario de marca */
+  --color-lavender-50: #f6f3fb;
+  --color-lavender-100: #ece4f6;
+  --color-lavender-200: #dbcbec;
+  --color-lavender-300: #c3aade;
+  --color-lavender-500: #8a68b8;
+  --color-lavender-600: #6d4e96;
+  --color-lavender-700: #573f79;
+
+  /* Rosa pastel — color secundario de marca */
+  --color-rose-50: #fdf3f5;
+  --color-rose-100: #fbe4e8;
+  --color-rose-200: #f3c9d1;
+  --color-rose-400: #d98da0;
+  --color-rose-600: #b3607a;
+
+  /* Dorado sutil — solo para pequeños detalles */
+  --color-gold-300: #ddc48a;
+  --color-gold-500: #b9944f;
+
+  /* Texto y neutros, con leve calidez lavanda */
+  --color-ink-900: #2b2733;
+  --color-ink-700: #46414f;
+  --color-ink-500: #6f697a;
+  --color-ink-400: #948da0;
+  --color-ink-200: #e2ddea;
+  --color-ink-100: #efebf3;
+
+  /* Semántico */
+  --color-background: var(--color-cream);
+  --color-foreground: var(--color-ink-900);
+
+  /* Sombra con leve tinte de marca en vez de negro puro */
+  --shadow-color: 273 20% 40%;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-white: var(--color-white);
+
+  --color-lavender-50: var(--color-lavender-50);
+  --color-lavender-100: var(--color-lavender-100);
+  --color-lavender-200: var(--color-lavender-200);
+  --color-lavender-300: var(--color-lavender-300);
+  --color-lavender-500: var(--color-lavender-500);
+  --color-lavender-600: var(--color-lavender-600);
+  --color-lavender-700: var(--color-lavender-700);
+
+  --color-rose-50: var(--color-rose-50);
+  --color-rose-100: var(--color-rose-100);
+  --color-rose-200: var(--color-rose-200);
+  --color-rose-400: var(--color-rose-400);
+  --color-rose-600: var(--color-rose-600);
+
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-500: var(--color-gold-500);
+
+  --color-ink-900: var(--color-ink-900);
+  --color-ink-700: var(--color-ink-700);
+  --color-ink-500: var(--color-ink-500);
+  --color-ink-400: var(--color-ink-400);
+  --color-ink-200: var(--color-ink-200);
+  --color-ink-100: var(--color-ink-100);
+
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+
+  --shadow-xs: 0 2px 8px -4px hsl(var(--shadow-color) / 0.18);
+  --shadow-softer: 0 6px 20px -10px hsl(var(--shadow-color) / 0.2);
+  --shadow-soft: 0 12px 40px -16px hsl(var(--shadow-color) / 0.28);
+  --shadow-lifted: 0 24px 60px -20px hsl(var(--shadow-color) / 0.34);
+
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+
+::selection {
+  background: var(--color-lavender-200);
+  color: var(--color-ink-900);
+}
+
+.shadow-xs {
+  box-shadow: var(--shadow-xs);
+}
+
+.shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+.shadow-softer {
+  box-shadow: var(--shadow-softer);
+}
+
+.shadow-lifted {
+  box-shadow: var(--shadow-lifted);
+}
+
+/* Estados de foco visibles para accesibilidad de teclado */
+:focus-visible {
+  outline: 2px solid var(--color-lavender-600);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Halo decorativo suave detrás del contenido del Hero y del CTA final.
+   Puramente visual — no afecta la interacción ni el layout. */
+.ambient-glow {
+  position: absolute;
+  inset: -10% -10% auto -10%;
+  height: 140%;
+  background:
+    radial-gradient(45% 55% at 20% 15%, hsl(273 45% 78% / 0.35), transparent 70%),
+    radial-gradient(40% 50% at 85% 30%, hsl(345 55% 85% / 0.3), transparent 70%);
+  filter: blur(48px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .interactive-lift {
+    transition: transform 0.35s var(--ease-premium), box-shadow 0.35s var(--ease-premium);
+  }
+
+  details[open] > summary ~ * {
+    animation: reveal-fade 0.32s var(--ease-premium);
+  }
+
+  .whatsapp-pulse::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: inherit;
+    animation: pulse-ring 2.6s var(--ease-premium) infinite;
+    z-index: -1;
+  }
+
+  .mobile-menu-enter {
+    animation: menu-in 0.28s var(--ease-premium);
+  }
+}
+
+@keyframes reveal-fade {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
