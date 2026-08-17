@@ -18,13 +18,23 @@ sociales, blog o nuevas páginas.
 
 | # | Ruta | Usada en | Por qué se eligió |
 |---|---|---|---|
-| 1 | `public/images/hero/home-hero.png` | Hero de la Home | De las 30 fotos, la única que retrata el gesto completo de "estoy comenzando un camino": cuerpo entero, sosteniendo y oliendo un jabón recién hecho, gran espacio negativo a la derecha para el texto. |
-| 2 | `public/images/hero/ebook-hero.png` | Hero de `/ebook` | Única fotografía que muestra literalmente "aprender leyendo a tu propio ritmo" — un recetario abierto, notas a mano, aceite esencial — en vez de una portada publicitaria inexistente. |
-| 3 | `public/images/products/ebook-card.png` | Tarjeta del Ebook (Home y comparador) | Flatlay de ingredientes sin persona (aceite esencial, lavanda, glicerina, utensilios) — representa el contenido del ebook sin repetir la escena de lectura del hero. |
-| 4 | `public/images/hero/curso-hero.png` | Hero de `/curso` | Captura el instante exacto de "tus primeros jabones": el bloque de glicerina aún sin cortar ni colorear, sobre la tabla de madera. |
-| 5 | `public/images/products/curso-card.png` | Tarjeta del Curso (Home y comparador) | Momento distinto al hero (vertiendo la base líquida en el molde, no cortando) para evitar repetir el mismo encuadre dentro de la misma página de producto. |
-| 6 | `public/images/hero/academia-hero.png` | Hero de `/academia` | Muestra el costado que diferencia a la Academia — planificación, mentalidad emprendedora (cuaderno, té, estantería de libros) — en vez de repetir la elaboración técnica ya representada en el Curso. |
-| 7 | `public/images/products/academia-card.png` | Tarjeta de la Academia (Home y comparador) | Empaquetando jabón con papel kraft: visualiza "presentación y comercialización", el paso adicional que solo ofrece la Academia frente al Curso. |
+| 1 | `public/images/hero/home-hero.webp` | Hero de la Home | De las 30 fotos, la única que retrata el gesto completo de "estoy comenzando un camino": cuerpo entero, sosteniendo y oliendo un jabón recién hecho, gran espacio negativo a la derecha para el texto. |
+| 2 | `public/images/hero/ebook-hero.webp` | Hero de `/ebook` | Única fotografía que muestra literalmente "aprender leyendo a tu propio ritmo" — un recetario abierto, notas a mano, aceite esencial — en vez de una portada publicitaria inexistente. |
+| 3 | `public/images/products/ebook-card.webp` | Tarjeta del Ebook (Home y comparador) | Flatlay de ingredientes sin persona (aceite esencial, lavanda, glicerina, utensilios) — representa el contenido del ebook sin repetir la escena de lectura del hero. |
+| 4 | `public/images/hero/curso-hero.webp` | Hero de `/curso` | Captura el instante exacto de "tus primeros jabones": el bloque de glicerina aún sin cortar ni colorear, sobre la tabla de madera. |
+| 5 | `public/images/products/curso-card.webp` | Tarjeta del Curso (Home y comparador) | Momento distinto al hero (vertiendo la base líquida en el molde, no cortando) para evitar repetir el mismo encuadre dentro de la misma página de producto. |
+| 6 | `public/images/hero/academia-hero.webp` | Hero de `/academia` | Muestra el costado que diferencia a la Academia — planificación, mentalidad emprendedora (cuaderno, té, estantería de libros) — en vez de repetir la elaboración técnica ya representada en el Curso. |
+| 7 | `public/images/products/academia-card.webp` | Tarjeta de la Academia (Home y comparador) | Empaquetando jabón con papel kraft: visualiza "presentación y comercialización", el paso adicional que solo ofrece la Academia frente al Curso. |
+
+## Optimización para hosting estático
+
+Las 7 fotografías se convirtieron de PNG a **WebP** (calidad 82) para el
+despliegue en hosting estático: mismo contenido visual, mismas
+proporciones, ~95% menos peso (de ~13.6MB a ~615KB en total). Los PNG
+originales se mantienen en las mismas carpetas como respaldo — no forman
+parte de las páginas (ningún componente los referencia), pero conviene
+eliminarlos del repositorio más adelante para no subir peso innecesario a
+Hostinger.
 
 ## Por qué NO hay imagen en ciertas secciones
 

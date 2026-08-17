@@ -1,14 +1,19 @@
 import { CheckIcon } from "@/components/shared/icons";
 
 interface AdditionalResourcesBlockProps {
+  title?: string;
   intro: string;
   items: string[];
 }
 
-export function AdditionalResourcesBlock({ intro, items }: AdditionalResourcesBlockProps) {
+export function AdditionalResourcesBlock({
+  title = "Recursos adicionales incluidos",
+  intro,
+  items,
+}: AdditionalResourcesBlockProps) {
   return (
     <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
-      <h2 className="text-2xl text-ink-900">Recursos adicionales incluidos</h2>
+      <h2 className="text-2xl text-ink-900">{title}</h2>
       <p className="mt-4 text-ink-500">{intro}</p>
       <ul className="mt-8 grid gap-3 sm:grid-cols-2">
         {items.map((item) => (

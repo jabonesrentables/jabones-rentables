@@ -43,6 +43,7 @@ export function ProductPageTemplate({ product }: { product: ProductContent }) {
 
       {product.additionalResources && (
         <AdditionalResourcesBlock
+          title={product.additionalResources.title}
           intro={product.additionalResources.intro}
           items={product.additionalResources.items}
         />

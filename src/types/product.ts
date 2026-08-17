@@ -39,6 +39,8 @@ export interface ProductContent {
   whatYouWillFind: string[];
   whatWeValueMost: string;
   additionalResources?: {
+    /** Título de la sección; por defecto "Recursos adicionales incluidos" */
+    title?: string;
     intro: string;
     items: string[];
   };

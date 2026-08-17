@@ -12,7 +12,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Ideal para quienes desean descubrir el mundo de la jabonería artesanal a través de 50 recetas de línea natural, aprendiendo sobre ingredientes naturales y cuidado de la piel.",
       buttonLabel: "Conocer el Ebook",
       image: {
-        src: "/images/products/ebook-card.png",
+        src: "/images/products/ebook-card.webp",
         alt: "Ingredientes y herramientas de jabonería natural — aceite esencial, flores de lavanda secas, glicerina y utensilios de madera — sobre una mesa iluminada por luz de mañana",
         reason:
           "Sección: selector de la Home y comparador. De las 30 fotos disponibles, esta es la única sin persona centrada puramente en ingredientes: representa el contenido real del ebook (ingredientes naturales, aromaterapia) sin repetir la escena de lectura del hero.",
@@ -25,7 +25,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Un ebook pensado para quienes desean iniciarse en la jabonería artesanal a través de recetas enfocadas en ingredientes naturales, cuidado de la piel y técnicas que podrán realizar a su propio ritmo.",
       ctaLabel: "Quiero conocer el Ebook",
       image: {
-        src: "/images/hero/ebook-hero.png",
+        src: "/images/hero/ebook-hero.webp",
         alt: "Mujer leyendo un libro de recetas de jabonería artesanal, tomando notas mientras sostiene un frasco de aceite esencial",
         reason:
           "Sección: Hero de la página del Ebook. Elegida porque es la única fotografía de la sesión que muestra literalmente el gesto de 'aprender leyendo a tu propio ritmo' — un recetario abierto, notas a mano, aceite esencial — en vez de una portada publicitaria.",
@@ -55,6 +55,19 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
     ],
     whatWeValueMost:
       "Lo que más valoramos de este ebook es que combina una amplia colección de recetas con información que ayuda a comprender mejor los ingredientes, sus propiedades y el cuidado de la piel. No se limita únicamente a mostrar recetas, sino que también entrega conocimientos que permiten entender el porqué de cada elaboración.",
+    additionalResources: {
+      title: "Bonos de regalo incluidos",
+      intro:
+        "Al adquirir el Ebook, recibes además estos 6 ebooks de regalo para seguir ampliando tu conocimiento en distintas áreas de la jabonería y el cuidado personal.",
+      items: [
+        "E-book para elaborar bombas de baño y sales + recetas.",
+        "E-book para hacer aceites de masaje corporales y faciales + recetas.",
+        "E-book para elaborar bálsamos y cacaos (lip balm) + recetas.",
+        "E-book de aromaterapia y aceites esenciales + recetas.",
+        "E-book de cómo hacer perfumes + recetas.",
+        "E-book de cómo cuidar la piel corporal y facial + recetas.",
+      ],
+    },
     faq: [
       {
         question: "¿Necesito experiencia previa?",
@@ -92,7 +105,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Ideal para quienes desean aprender a elaborar sus primeros jabones mediante una formación en video que les permita avanzar paso a paso y ganar confianza.",
       buttonLabel: "Conocer el Curso",
       image: {
-        src: "/images/products/curso-card.png",
+        src: "/images/products/curso-card.webp",
         alt: "Mujer vertiendo base de glicerina líquida en un molde de silicona, con jabones terminados de fondo",
         reason:
           "Sección: selector de la Home. Objetivo: mostrar acción y aprendizaje práctico frente al ebook (más contemplativo) y la academia (más ambiciosa). Se eligió un momento distinto al del hero (vertiendo, no cortando) para evitar repetir el mismo encuadre entre tarjeta y hero del mismo producto.",
@@ -105,7 +118,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Un curso diseñado para acompañarte paso a paso, ayudándote a convertir la duda en confianza mientras aprendes las técnicas fundamentales de la jabonería artesanal.",
       ctaLabel: "Comenzar con el Curso",
       image: {
-        src: "/images/hero/curso-hero.png",
+        src: "/images/hero/curso-hero.webp",
         alt: "Mujer colocando un bloque de jabón de glicerina recién fundido sobre una tabla de madera, lista para cortar sus primeras barras",
         reason:
           "Sección: Hero de la página del Curso. Elegida porque captura el instante exacto de 'tus primeros jabones' — el bloque aún sin cortar, sin color añadido — transmitiendo 'puedo hacerlo, alguien me va a guiar' sin necesitar texto adicional.",
@@ -193,7 +206,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Ideal para quienes desean desarrollar una habilidad creativa y explorar la posibilidad de convertirla en un proyecto o emprendimiento.",
       buttonLabel: "Conocer la Academia",
       image: {
-        src: "/images/products/academia-card.png",
+        src: "/images/products/academia-card.webp",
         alt: "Mujer envolviendo una barra de jabón artesanal con papel kraft, con más jabones ya empaquetados sobre la mesa",
         reason:
           "Sección: selector de la Home. Objetivo: comunicar el paso adicional que solo ofrece la Academia — presentación y comercialización — sin símbolos de lujo o dinero. Distinta a la del hero (planificación) para narrar dos momentos del mismo camino emprendedor.",
@@ -206,7 +219,7 @@ export const PRODUCTS: Record<ProductSlug, ProductContent> = {
         "Una formación integral que combina aprendizaje técnico, acompañamiento y herramientas orientadas al crecimiento personal y al emprendimiento.",
       ctaLabel: "Acceder a la Academia",
       image: {
-        src: "/images/hero/academia-hero.png",
+        src: "/images/hero/academia-hero.webp",
         alt: "Mujer escribiendo en un cuaderno junto a una taza de té, con jabones artesanales terminados y una estantería de libros de fondo",
         reason:
           "Sección: Hero de la página de la Academia. Elegida frente a las demás opciones porque muestra el costado que diferencia a la Academia — planificación, mentalidad emprendedora — y no solo la elaboración técnica, ya representada en el Curso. Evita cualquier estética de lujo excesivo.",
